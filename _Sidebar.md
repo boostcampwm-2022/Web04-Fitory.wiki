@@ -14,3 +14,11 @@
 **✏️ Reviews**
 
 **💬 Scrums**
+<details>
+<summary>Week 1</summary>
+<div markdown="week1">
+
+[Week1_Day01 (221107)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day01-(221107))
+
+</div>
+</details>
