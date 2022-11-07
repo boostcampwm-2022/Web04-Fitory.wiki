@@ -1,22 +1,22 @@
-[🏠 **Home** ](https://github.com/boostcampwm-2022/Web04-Fitory/wiki)
+### [🏠 Home ](https://github.com/boostcampwm-2022/Web04-Fitory/wiki)
 
-**💻 Projects**
+### 💻 Projects
 
-**🤝 Rules**
+### 🤝 Rules
 - [그라운드 룰](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Ground-Rule)
 - [개발 문화](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
 - [컨벤션](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Branch 전략](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
-**👾 Trouble Shootings**
+### 👾 Trouble Shootings
 
-**🛠 Tech Semina**
+### 🛠 Tech Semina
 
-**🏃‍♂️ Sprint**
+### 🏃‍♂️ Sprint
 
-**✏️ Reviews**
+### ✏️ Reviews
 
-**💬 Scrums**
+### 💬 Scrums
 <details>
 <summary>Week 1</summary>
 <div markdown="week1">
