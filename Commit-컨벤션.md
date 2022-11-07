@@ -14,14 +14,3 @@ Commit 예시
 
 - `✨ [feat] #5 : 로그인 기능 추가`
 - `📝 [docs] #noissue : Update README.md`
-
-
-
-
-## 이슈
-
-
-## 코드 리뷰
-
-## Git 브렌치 전략
-- `release` 브렌치에 PR 후 Merge하면 자동 배포가 된다.
