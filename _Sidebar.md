@@ -4,12 +4,12 @@
 
 **🤝 Rules**
 
-**💥 Trouble Shootings**
+**👾 Trouble Shootings**
 
-**🛠 Tech Posts**
+**🛠 Tech Semina**
 
-**☀️ Meetings**
+**🏃‍♂️ Sprint**
 
-**🌵 Reviews**
+**✏️ Reviews**
 
-**🌈 Scrums**
+**💬 Scrums**
