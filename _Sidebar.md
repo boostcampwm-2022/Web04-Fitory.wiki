@@ -1,6 +1,7 @@
 ### [🏠 Home ](https://github.com/boostcampwm-2022/Web04-Fitory/wiki)
 
 ### 💻 Projects
+
 - [📝 기획서](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ### 🤝 Rules
