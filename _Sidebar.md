@@ -13,7 +13,7 @@
 
 ### 🎙️ Meeting
 - [22.11.09 기술스택 결정 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98)
-- [22.11.09 멘토링 피드백 기반 대책 회의]() 
+- [22.11.09 멘토링 피드백 기반 대책 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09.-%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B8%B0%EB%B0%98-%EB%8C%80%EC%B1%85-%ED%9A%8C%EC%9D%98) 
 ### 👾 Trouble Shootings
 
 ### 🛠 Tech Semina
