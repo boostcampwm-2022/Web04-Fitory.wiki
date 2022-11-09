@@ -15,7 +15,7 @@
 
 ### 🛠 Tech Semina
 <details>
-<summary>기술 소개 (221109)</summary>
+<summary>221109 기술소개</summary>
 <div markdown="Tech Semina">
 
 - []()
