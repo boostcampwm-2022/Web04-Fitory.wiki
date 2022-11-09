@@ -28,6 +28,7 @@
 
 - [Week1_Day01 (221107)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day01-(221107))
 - [Week1_Day02 (221108)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day02-(221108))
+- [Week1_Day03 (221109)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day03-(221109))
 
 </div>
 </details>
