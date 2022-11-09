@@ -14,7 +14,7 @@
 ### 👾 Trouble Shootings
 
 ### 🛠 Tech Semina
-- [22.11.09. 기술소개 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory.wiki.git)
+- [22.11.09. 기술소개 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
 
 ### 🏃‍♂️ Sprint
 
