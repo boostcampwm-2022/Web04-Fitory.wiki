@@ -11,6 +11,8 @@
 - [🎯 컨벤션](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🔱 Branch 전략](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
+### 🎙️ Meeting
+
 ### 👾 Trouble Shootings
 
 ### 🛠 Tech Semina
