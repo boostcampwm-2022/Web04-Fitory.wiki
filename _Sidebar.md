@@ -14,6 +14,14 @@
 ### 👾 Trouble Shootings
 
 ### 🛠 Tech Semina
+<details>
+<summary>22.11.09 기술 소개</summary>
+<div markdown="Tech Semina">
+
+- []()
+
+</div>
+</details>
 
 ### 🏃‍♂️ Sprint
 
