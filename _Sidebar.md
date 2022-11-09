@@ -12,6 +12,7 @@
 - [🔱 Branch 전략](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
 ### 🎙️ Meeting
+- [22.11.09 기술스택 결정 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98)
 
 ### 👾 Trouble Shootings
 
