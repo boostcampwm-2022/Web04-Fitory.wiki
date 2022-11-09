@@ -24,7 +24,7 @@
 ### ✏️ Reviews
 - [1주차 회고](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
-### 💎Mentoring
+### 💎 Mentoring
 
 ### 💬 Scrums
 <details>
