@@ -77,3 +77,5 @@
 
 </div>
 </details>
+
+### [🍻 주말에 뭐해요?](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%A3%BC%EB%A7%90%EC%97%90-%EB%AD%90%ED%95%B4%EC%9A%94%3F)
