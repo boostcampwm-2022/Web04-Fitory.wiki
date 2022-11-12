@@ -29,7 +29,6 @@
 ┃ ┣ 📜App.tsx          // 페이지 라우팅 컴포넌트
 ┃ ┣ 📜index.tsx        // 렌더링 파일
 ┣ 📜.eslintrc.js       // eslint 설정 파일
-┣ 📜.prettierrc        // prettier 설정 파일
 ┣ 📜cypress.json       // cypress 설정 파일    
 ┣ 📜tsconfig.json      // 타입스크립트 설정 파일
 ┣ 📜webpack.common.js  // 공통 웹팩 설정 파일
