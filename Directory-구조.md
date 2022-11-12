@@ -1,7 +1,5 @@
 > 새 Directory가 필요할 경우 팀에 공유한 뒤 추가하시면 됩니다.
 
-<br />
-
 # 🌕 FrontEnd
 
 ```
@@ -69,8 +67,6 @@ import * as s from './style';
 
 return <s.Title />
 ```
-
-<br />
 
 # 🌑 BackEnd
 
