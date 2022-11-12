@@ -4,4 +4,4 @@
 - **dev** : feature 단위 개발이 완료되면 Merge 해요.
 - ~~**feat-#issue** : feature 단위의 개발을 진행해요.~~
 - **feat-${대분류}-${중분류}** : 화면 단위의 branch를 생성해요.
-  - 예시) feat-home-main
+  - 예시) feat-[FE]home-main
