@@ -13,6 +13,7 @@
 - [🎏 개발 문화](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)
 - [🎯 컨벤션](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🔱 Branch 전략](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Branch-%EC%A0%84%EB%9E%B5)
+- [🧪 테스트 전략](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 
 ### 🎙️ Meeting
 - [22.11.09 기술스택 결정 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98)
