@@ -8,8 +8,8 @@
 
 ```
 📦client
- ┃ ┣ 📂.storybook       // 스토리북 전역 설정 파일
- ┃ ┣ 📂__tests__        // Jest 테스트 코드
+ ┣ 📂.storybook       // 스토리북 전역 설정 파일
+ ┣ 📂__tests__        // Jest 테스트 코드
  ┣ 📂cypress 
  ┃ ┣ 📂intergration     // cypress 테스트 코드
  ┃ ┣ 📂pulgins          // cypress 플러그인
