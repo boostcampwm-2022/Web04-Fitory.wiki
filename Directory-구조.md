@@ -2,9 +2,9 @@
 
 > 새 Directory가 필요할 경우 팀에 공유한 뒤 추가하시면 됩니다.
 
-⚠️ 꼭 필요한 경우가 아니면 깊은 Directory 중첩을 피한다.
+<br />
 
-# FrontEnd
+# 🌕 FrontEnd
 
 ```
 📦client
@@ -70,5 +70,6 @@ import * as s from './style';
 return <s.Title />
 ```
 
+<br />
 
-# BackEnd
+# 🌑 BackEnd
