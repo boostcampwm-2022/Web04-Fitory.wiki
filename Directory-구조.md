@@ -13,7 +13,7 @@
 ┣ 📂public             
 ┃ ┣ 📂images           // 이미지 파일
 ┃ ┣ 📂fonts            // 글꼴 파일
-┣ 📂src
+┣ 📂src                
 ┃ ┣ 📂components       // 페이지 하위 컴포넌트 (* 아래 components Rule 참조)
 ┃ ┃ ┣ 📂design         // 디자인 시스템 컴포넌트 (ex. Modal, DropDown)
 ┃ ┣ 📂hoc              // 고차 컴포넌트 (ex. Context)
@@ -69,4 +69,16 @@ return <s.Title />
 
 # 🌑 BackEnd
 
-### 작성중..
+```
+📦server
+┣ 📂src
+┃ ┣ 📜app.controller.spec.ts   // 컨트롤러를 위한 단위 테스트
+┃ ┣ 📜app.controller.ts        // 하나의 라우터가 있는 기본 컨트롤러
+┃ ┣ 📜app.module.ts            // 애플리케이션의 루트 모듈
+┃ ┣ 📜app.service.ts           // 단일 메서드를 사용하는 기본 서비스
+┃ ┣ 📜main.ts                  // 핵심 기능 NestFactory를 사용하여 Nest 애플리케이션 인스턴스를 생성하는 애플리케이션의 엔트리 파일
+┣ 📂test
+┣ 📜.eslintrc.js               // eslint 설정 파일
+┣ 📜nest-cli.json              // nest 설정 파일
+┣ 📜tsconfig.json              // 타입스크립트 설정 파일
+```
