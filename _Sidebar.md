@@ -24,6 +24,7 @@
 - [22.11.09. 기술소개 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
 
 ### 🏃‍♂️ Sprint
+- [2주차 스프린트 계획](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
 ### ✏️ Reviews
 - [1주차 회고](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
