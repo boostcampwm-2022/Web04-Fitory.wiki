@@ -55,7 +55,7 @@
 <summary>Week 2</summary>
 <div markdown="week1">
 
-- [Week2_Day01 (221114)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day06-(221114))
+- [Week2_Day01 (221114)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day01-(221114))
 
 </div>
 </details>
