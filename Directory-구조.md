@@ -10,7 +10,8 @@
 ┃ ┣ 📂intergration     // cypress 테스트 코드 ❗️파일 이름은 'mypage.spec.ts'와 같은 형식으로 한다.
 ┃ ┣ 📂pulgins          // cypress 플러그인
 ┃ ┣ 📂support          // cypress 커스텀 함수
-┣ 📂public             
+┣ 📂public
+┃ ┣ 📂icons            // 아이콘 파일 
 ┃ ┣ 📂images           // 이미지 파일
 ┃ ┣ 📂fonts            // 글꼴 파일
 ┣ 📂src                
