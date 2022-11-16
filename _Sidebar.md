@@ -23,7 +23,7 @@
 
 ### 🛠 Tech Semina
 - [22.11.09. 기술소개 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
-- [22.11.14. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.16.-%EA%B8%B0%EC%88%A0%EC%86%8C%EA%B0%9C-%ED%85%8C%ED%81%AC-%EC%84%B8%EB%AF%B8%EB%82%98)
+- [22.11.16. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.16.-%EA%B8%B0%EC%88%A0%EC%86%8C%EA%B0%9C-%ED%85%8C%ED%81%AC-%EC%84%B8%EB%AF%B8%EB%82%98)
 
 ### 🔰 초심자를 위한 기술 가이드
 - [기술 가이드 모음집](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%F0%9F%94%B0-%EC%B4%88%EC%8B%AC%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B8%B0%EC%88%A0-%EA%B0%80%EC%9D%B4%EB%93%9C-%EB%AA%A8%EC%9D%8C)
