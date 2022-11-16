@@ -23,7 +23,7 @@
 |     Week     |    월       |      화     |      수      |      목     |      금      |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 |   1    |  [11/7](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day01-(221107))   |  [11/8](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day02-(221108))   |  [11/9](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day03-(221109))   |  [11/10](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day04-(221110))   |  [11/11](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week1_Day05-(221111))   |
-|   2    |  [11/14](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day01-(221114))   |  [11/15](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day02-(221115))   |  [11/16](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.16.-%EA%B8%B0%EC%88%A0%EC%86%8C%EA%B0%9C-%ED%85%8C%ED%81%AC-%EC%84%B8%EB%AF%B8%EB%82%98)   |  [11/17]()   |  [11/18]()   |
+|   2    |  [11/14](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day01-(221114))   |  [11/15](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day02-(221115))   |  [11/16](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week2_Day03-(221116))   |  [11/17]()   |  [11/18]()   |
 |   3    |  [11/21]()   |  [11/22]()   |  [11/23]()   |  [11/24]()   |  [11/25]()   |
 |   4    |  [11/28]()   |  [11/29]()   |  [11/30]()   |  [12/1]()   |  [12/2]()   |
 |   5    |  [12/5]()   |  [12/6]()   |  [12/7]()   |  [12/8]()   |  [12/9]()   |
