@@ -3,7 +3,7 @@
 ### 💻 Projects
 
 - [📝 기획서](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [🎨 디자인](https://www.figma.com/file/m9Lf5YNclcPupT5u3a0fV6/Fitory_Web04?node-id=1%3A2&t=Ry24B2fOAVzjAHE9-0)
+- [🎨 디자인](https://www.figma.com/file/m9Lf5YNclcPupT5u3a0fV6/Fitory_Web04?node-id=1%3A2&t=tMyoVmLmgr8UWDWw-1)
 - [💯 백로그](https://docs.google.com/spreadsheets/d/1-_tgyLihJB6Try6Ih73x5vskW1EMVngvyt2B0Z5tMGM/edit?usp=sharing)
 - [💿 ERD](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/ERD)
 - [📂 Directory 구조](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Directory-%EA%B5%AC%EC%A1%B0)
