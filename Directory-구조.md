@@ -17,6 +17,9 @@
 ┣ 📂src                
 ┃ ┣ 📂components       // 페이지 하위 컴포넌트 (* 아래 components Rule 참조)
 ┃ ┃ ┣ 📂design         // 디자인 시스템 컴포넌트 (ex. Modal, DropDown)
+┃ ┣ 📂constants
+┃ ┃ ┣ 📜consts.ts      // `const` 키워드 정의 상수
+┃ ┃ ┣ 📜enums.ts       // `enum` 키워드 정의 상수
 ┃ ┣ 📂hoc              // 고차 컴포넌트 (ex. Context)
 ┃ ┣ 📂hooks            // 커스텀 훅 ❗️상태에 영향을 받는 중복되는 로직을 커스텀 훅으로 분리한다. 파일 이름은 'use...'로 시작한다.
 ┃ ┣ 📂pages            // 페이지 루트 컴포넌트
