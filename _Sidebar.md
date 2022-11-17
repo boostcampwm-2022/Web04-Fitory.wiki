@@ -22,7 +22,7 @@
 ### 👾 Trouble Shootings
 
 ### 🛠 Tech Semina
-- [22.11.09. 기술소개 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
+- [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
 - [22.11.16. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.16.-%EA%B8%B0%EC%88%A0%EC%86%8C%EA%B0%9C-%ED%85%8C%ED%81%AC-%EC%84%B8%EB%AF%B8%EB%82%98)
 
 ### 🔰 초심자를 위한 기술 가이드
