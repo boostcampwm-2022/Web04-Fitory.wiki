@@ -7,7 +7,7 @@
 |[J029 김동규](https://github.com/KingDonggyu)|[J118 왕승재](https://github.com/essential2189)|[J160 이진재](https://github.com/edac99)|[J204 최시운](https://github.com/xilucks)|
 | :-----------: | :-------------:|:---------------:|:----------------------: |
 |<img src="https://user-images.githubusercontent.com/33220404/200208290-69767041-27b7-40c5-a14f-57278ff764f5.jpeg"  width="200" height="200"/>|<img src="https://avatars.githubusercontent.com/u/70889358?v=4"  width="200" height="200"/>|<img src="https://user-images.githubusercontent.com/79911816/200220454-76cf22bf-fa41-405f-87f9-473219a90fbe.png"  width="200" height="200"/>|<img src="https://avatars.githubusercontent.com/u/78866590?s=400&u=4514e20abcb35e9c818e568079ea48aabaabe864&v=4"  width="200" height="200"/>|
-| 😆 | 🤬 | 😆 | 🧐  |
+| 🧐 | 🤬 | 😆 | 🧐  |
 
 **현재 내 상태**
 
