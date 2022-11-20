@@ -22,7 +22,7 @@
 ┃ ┃ ┣ 📜enums.ts       // `enum` 키워드 정의 상수
 ┃ ┣ 📂hoc              // 고차 컴포넌트 (ex. Context)
 ┃ ┣ 📂hooks            // 커스텀 훅 ❗️상태에 영향을 받는 중복되는 로직을 커스텀 훅으로 분리한다. 파일 이름은 'use...'로 시작한다.
-┃ ┣ 📂pages            // 페이지 루트 컴포넌트
+┃ ┣ 📂pages            // 페이지 루트 컴포넌트 ❗️파일 이름은 '...Page'로 끝난다.
 ┃ ┣ 📂services         // 외부 API 인터페이스 ❗️파일 이름은 '...API'로 끝난다.
 ┃ ┣ 📂stores           // zusthand store ❗️파일 이름은 '...Store'로 끝난다.
 ┃ ┣ 📂stories          // 스토리북 파일 ❗️ 파일 이름은 'Button.stories.tsx'와 같은 형식으로 한다.
