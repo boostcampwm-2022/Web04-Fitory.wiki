@@ -3,5 +3,8 @@
 - **master** : 의미 있는 변화와 작업이 완료된 코드에 대해 Merge 해요. master에 Merge된 코드는 자동으로 배포가 돼요.
 - **dev** : feature 단위 개발이 완료되면 Merge 해요.
 - ~~**feat-#issue** : feature 단위의 개발을 진행해요.~~
-- **feat/${대분류}-${중분류}** : 화면 단위의 branch를 생성해요.
+- **feat/${영역}-${대분류}-${중분류}-${소분류}** : 화면 단위의 branch를 생성해요.
+
+  - 소분류는 optional! 필요하면 추가해요.
+  - snake_case로 작성해요.
   - 예시) feat/FE-home-main
