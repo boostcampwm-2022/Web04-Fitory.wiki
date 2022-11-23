@@ -81,7 +81,7 @@ return <s.Title />
 
 ❗️nest.js generator를 통해 생성된 것들은 기본적으로 📜*.controller.ts, 📜*.service.ts, 📜*.module.ts, 📂dto 가 생성됩니다.
 
-❗️nest.js의 파일명은 기본적으로 **Kebab Case**를 사용합니다. [참고 링크](https://stackoverflow.com/questions/61666498/file-naming-in-nest-js)
+❗️nest.js의 파일명은 기본적으로 **Kebab Case**를 사용하고, 이름.기능.ts 형식을 갖습니다. [참고 링크](https://stackoverflow.com/questions/61666498/file-naming-in-nest-js)
 
 - 📜*.entity.ts : TypeORM을 이용해 DB에 테이블을 만들어주는 친구입니다.
 
@@ -97,7 +97,7 @@ return <s.Title />
 │   │   └── 📜typeorm.config.ts         // DB 접속을 위한 설정
 │   ├── 📂exception
 │   │   ├── 📜http-error.ts             // Nest.js에서 제공하는 에러 이외에 custom http error를 내기 위함
-│   │   └── 📜http-exception-filter.ts  // 전역 에러 형식(탬플릿) 지정
+│   │   └── 📜http-exception.filter.ts  // 전역 에러 형식(탬플릿) 지정
 │   ├── 📂exercises                     // exercises 테이블에 관한 API들,❗️nest.js generator를 통해 생성
 │   │   ├── 📂dto                       // `POST`를 통해 DB로 들어가는 값들의 타입 검증
 │   │   ├── 📂entities
