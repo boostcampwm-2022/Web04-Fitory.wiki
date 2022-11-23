@@ -129,7 +129,7 @@ return <s.Title />
 │   ├── 📂utils                         // 백엔드에서 전체적으로 자주 쓰이는 것들을 모듈화해 분리하는 곳
 │   │   └── 📜env.ts
 │   ├── 📜app.module.ts                 // 구현한 기능들을 import 하는 곳
-│   └── 📜main.ts                       // 서버가 실행되는 곳, 각종 서버 설정과 filter를 설정하는 곳
+│   └── 📜main.ts                       // 서버가 실행되는 곳, 각종 서버 설정과 filter(pipeline)를 설정하는 곳
 ├── 📂test                              // e2e 테스트 코드 작성하는 곳
 ├── 📜README.md
 ├── 📜nest-cli.json                     // nest.js cli 사용을 위함    
