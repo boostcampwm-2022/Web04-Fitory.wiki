@@ -77,55 +77,64 @@ return <s.Title />
 
 > 참고해보면 좋을 소스 : [nestjs-realworld-example-app](https://github.com/lujakob/nestjs-realworld-example-app)
 
+
+
+❗️nest.js generator를 통해 생성된 것들은 기본적으로 📜*.controller.ts, 📜*.service.ts, 📜*.module.ts, 📂dto 가 생성됩니다.
+
+❗️nest.js의 파일명은 기본적으로 **Kebab Case**를 사용합니다. [참고 링크](https://stackoverflow.com/questions/61666498/file-naming-in-nest-js)
+
+- 📜*.entity.ts : TypeORM을 이용해 DB에 테이블을 만들어주는 친구입니다.
+
+- 📂dto, 📜*.dto.ts : `POST`를 통해 DB로 들어가는 값들의 타입 검증
+
 ```
 📦server
-├── 📜README.md
-├── 📜nest-cli.json
-├── 📜package-lock.json
-├── 📜package.json
 ├── 📂src
-│   ├── 📂alarms
+│   ├── 📂alarms                        // alarms 테이블에 관한 API들,❗️nest.js generator를 통해 생성
 │   │   └── 📂entities
 │   │       └── 📜alram.entity.ts
-│   ├── 📜app.module.ts
 │   ├── 📂config
-│   │   └── 📜typeorm.config.ts
+│   │   └── 📜typeorm.config.ts         // DB 접속을 위한 설정
 │   ├── 📂exception
-│   │   ├── 📜HttpError.ts
-│   │   └── 📜HttpExceptionFilter.ts
-│   ├── 📂exercises
-│   │   ├── 📂dto
+│   │   ├── 📜http-error.ts             // Nest.js에서 제공하는 에러 이외에 custom http error를 내기 위함
+│   │   └── 📜http-exception-filter.ts  // 전역 에러 형식(탬플릿) 지정
+│   ├── 📂exercises                     // exercises 테이블에 관한 API들,❗️nest.js generator를 통해 생성
+│   │   ├── 📂dto                       // `POST`를 통해 DB로 들어가는 값들의 타입 검증
 │   │   ├── 📂entities
 │   │   │   └── 📜exercise.entity.ts
-│   ├── 📂follows
+│   ├── 📂follows                       // follows 테이블에 관한 API들,❗️nest.js generator를 통해 생성
 │   │   ├── 📂entities
 │   │   │   └── 📜follow.entity.ts
-│   ├── 📜main.ts
-│   ├── 📂oauth
-│   │   ├── 📂google-oauth
-│   │   │   ├── 📂dto
-│   │   │   │   └── 📜google-user.dto.ts
-│   │   │   └── 📂utils
-│   │   └── 📂jwt
-│   ├── 📂routines
-│   │   ├── 📂dto
+│   ├── 📂oauth                         // oauth에 관한 API들, 추후에 google 이외에도 추가될 가능성을 고려해 제작
+│   │   ├── 📂google-oauth              // google oauth에 관한 API들,❗️nest.js generator를 통해 생성
+│   │   │   ├── 📂dto                   // `POST`를 통해 DB로 들어가는 값들의 타입 검증
+│   │   └── 📂jwt                       
+│   │   │   └── 📜jwt.strategy.ts       // jwt 쿠키 발행 및 검증
+│   ├── 📂routines                      // routines에 관한 API들,❗️nest.js generator를 통해 생성
+│   │   ├── 📂dto                       // `POST`를 통해 DB로 들어가는 값들의 타입 검증
 │   │   ├── 📂entities
 │   │   │   └── 📜routine.entity.ts
-│   ├── 📂sbd_records
-│   │   ├── 📂dto
+│   ├── 📂sbd_records                   // sbd_records에 관한 API들,❗️nest.js generator를 통해 생성
+│   │   ├── 📂dto                       // `POST`를 통해 DB로 들어가는 값들의 타입 검증
 │   │   ├── 📂entities
 │   │   │   └── 📜sbd_record.entity.ts
-│   ├── 📂sbd_statistics
+│   ├── 📂sbd_statistics                // sbd_statistics에 관한 API들,❗️nest.js generator를 통해 생성
 │   │   ├── 📂entities
 │   │   │   └── 📜sbd_statistics.entity.ts
-│   ├── 📂types
-│   ├── 📂users
-│   │   ├── 📂dto
+│   ├── 📂types                         // 커스텀 타입, 파일 이름은 'request.d.ts'와 같은 형식으로 한다.
+│   ├── 📂users                         // users에 관한 API들,❗️nest.js generator를 통해 생성
+│   │   ├── 📂dto                       // `POST`를 통해 DB로 들어가는 값들의 타입 검증
 │   │   ├── 📂entities
 │   │   │   └── 📜user.entity.ts
-│   └── 📂utils
-│       └── 📜env.ts
-├── 📂test
+│   ├── 📂utils                         // 백엔드에서 전체적으로 자주 쓰이는 것들을 모듈화해 분리하는 곳
+│   │   └── 📜env.ts
+│   ├── 📜app.module.ts                 // 구현한 기능들을 import 하는 곳
+│   └── 📜main.ts                       // 서버가 실행되는 곳, 각종 서버 설정과 filter를 설정하는 곳
+├── 📂test                              // e2e 테스트 코드 작성하는 곳
+├── 📜README.md
+├── 📜nest-cli.json                     // nest.js cli 사용을 위함    
+├── 📜package-lock.json
+├── 📜package.json
 ├── 📜tsconfig.build.json
-└── 📜tsconfig.json
+└── 📜tsconfig.json                     // 타입스크립트 설정 파일
 ```
