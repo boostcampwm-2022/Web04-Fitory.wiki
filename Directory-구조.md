@@ -85,9 +85,6 @@ return <s.Title />
 ├── 📜package.json
 ├── 📂src
 │   ├── 📂alarms
-│   │   ├── 📜alarms.controller.ts
-│   │   ├── 📜alarms.module.ts
-│   │   ├── 📜alarms.service.ts
 │   │   └── 📂entities
 │   │       └── 📜alram.entity.ts
 │   ├── 📜app.module.ts
@@ -98,72 +95,37 @@ return <s.Title />
 │   │   └── 📜HttpExceptionFilter.ts
 │   ├── 📂exercises
 │   │   ├── 📂dto
-│   │   │   ├── 📜every-date.dto.ts
-│   │   │   └── 📜history-of-month.dto.ts
 │   │   ├── 📂entities
 │   │   │   └── 📜exercise.entity.ts
-│   │   ├── 📜exercises.controller.ts
-│   │   ├── 📜exercises.module.ts
-│   │   └── 📜exercises.service.ts
 │   ├── 📂follows
 │   │   ├── 📂entities
 │   │   │   └── 📜follow.entity.ts
-│   │   ├── 📜follows.controller.ts
-│   │   ├── 📜follows.module.ts
-│   │   └── 📜follows.service.ts
 │   ├── 📜main.ts
 │   ├── 📂oauth
 │   │   ├── 📂google-oauth
 │   │   │   ├── 📂dto
 │   │   │   │   └── 📜google-user.dto.ts
-│   │   │   ├── 📜google-oauth.controller.spec.ts
-│   │   │   ├── 📜google-oauth.controller.ts
-│   │   │   ├── 📜google-oauth.module.ts
-│   │   │   ├── 📜google-oauth.service.spec.ts
-│   │   │   ├── 📜google-oauth.service.ts
 │   │   │   └── 📂utils
-│   │   │       └── 📜google.strategy.ts
 │   │   └── 📂jwt
-│   │       └── 📜jwt.strategy.ts
 │   ├── 📂routines
 │   │   ├── 📂dto
-│   │   │   └── 📜routine-list.dto.ts
 │   │   ├── 📂entities
 │   │   │   └── 📜routine.entity.ts
-│   │   ├── 📜routines.controller.ts
-│   │   ├── 📜routines.module.ts
-│   │   └── 📜routines.service.ts
 │   ├── 📂sbd_records
 │   │   ├── 📂dto
-│   │   │   ├── 📜best-record.dto.ts
-│   │   │   └── 📜every-record.dto.ts
 │   │   ├── 📂entities
 │   │   │   └── 📜sbd_record.entity.ts
-│   │   ├── 📜sbd_records.controller.ts
-│   │   ├── 📜sbd_records.module.ts
-│   │   └── 📜sbd_records.service.ts
 │   ├── 📂sbd_statistics
 │   │   ├── 📂entities
 │   │   │   └── 📜sbd_statistics.entity.ts
-│   │   ├── 📜sbd_statistics.controller.ts
-│   │   ├── 📜sbd_statistics.module.ts
-│   │   └── 📜sbd_statistics.service.ts
 │   ├── 📂types
-│   │   ├── 📜jwt.d.ts
-│   │   └── 📜request.d.ts
 │   ├── 📂users
 │   │   ├── 📂dto
-│   │   │   └── 📜users-info.dto.ts
 │   │   ├── 📂entities
 │   │   │   └── 📜user.entity.ts
-│   │   ├── 📜users.controller.ts
-│   │   ├── 📜users.module.ts
-│   │   └── 📜users.service.ts
 │   └── 📂utils
 │       └── 📜env.ts
 ├── 📂test
-│   ├── 📜app.e2e-spec.ts
-│   └── 📜jest-e2e.json
 ├── 📜tsconfig.build.json
 └── 📜tsconfig.json
 ```
