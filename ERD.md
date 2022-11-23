@@ -1,7 +1,8 @@
 https://www.erdcloud.com/d/bRGfktLG4W76BaGif
 
 ### v0.3 221123
-![image](https://user-images.githubusercontent.com/79911816/203480980-66c0e064-b8f4-4816-af6c-3d15717472f8.png)
+![Fitory](https://user-images.githubusercontent.com/70889358/203580969-d71559d9-69be-49a9-b2e2-1774e04949c8.png)
+
 
 
 ### v0.2 221114
