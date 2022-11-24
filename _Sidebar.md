@@ -76,6 +76,7 @@
 
 - [Week3_Day01 (221121)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week3_Day01-(221121))
 - [Week3_Day02 (221122)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week3_Day02-(221122))
+- [Week3_Day04 (221124)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week3_Day04-(221124))
 
 </div>
 </details>
