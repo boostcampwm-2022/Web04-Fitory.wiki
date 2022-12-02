@@ -8,6 +8,7 @@
 - [💿 ERD](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/ERD)
 - [📂 Directory 구조](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Directory-%EA%B5%AC%EC%A1%B0)
 - [📞 API 명세](https://half-straw-a69.notion.site/API-8a604ef105d44a3d8d6833b3698ae5a2)
+- [🛠️ 기술 스택 선정](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95) 
 
 ### 🤝 Rules
 - [⛳ 그라운드 룰](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
