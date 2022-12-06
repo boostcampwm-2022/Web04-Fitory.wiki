@@ -21,7 +21,7 @@
 - [22.11.09 기술스택 결정 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98)
 - [22.11.09 멘토링 피드백 기반 대책 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09.-%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B8%B0%EB%B0%98-%EB%8C%80%EC%B1%85-%ED%9A%8C%EC%9D%98) 
 ### 👾 Trouble Shootings
-- [⏰ Date 객체가 내 PC 날짜를 참조하는거였다니..?](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Date-%EA%B0%9D%EC%B2%B4%EA%B0%80-%EB%82%B4-PC-%EB%82%A0%EC%A7%9C%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EB%8A%94%EA%B1%B0%EC%98%80%EB%8B%A4%EB%8B%88..%3F)
+- [Date 객체가 내 PC 날짜를 참조하는거였어..?](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Date-%EA%B0%9D%EC%B2%B4%EA%B0%80-%EB%82%B4-PC-%EB%82%A0%EC%A7%9C%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EB%8A%94%EA%B1%B0%EC%98%80%EC%96%B4..%3F)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
