@@ -1,3 +1,5 @@
+> 작성자 : 왕승재
+
 # 기존 방식의 문제점
 
 <img src="https://user-images.githubusercontent.com/70889358/206100080-41f74bc9-23a8-4054-a096-d54baca5d437.png" width="40%" />
