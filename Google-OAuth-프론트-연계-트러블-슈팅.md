@@ -59,7 +59,7 @@ async googleOAuthCallback(@Body() body: AccessTokenDto, @Res() res: Response) {
 
 <img src="https://user-images.githubusercontent.com/70889358/206100150-daca7e0c-c28b-4f1a-b537-3cf35dc91fc9.png" width="30%"/>
 
-- [구글 공식 문서](https://developers.google.com/identity/protocols/oauth2)](https://developers.google.com/identity/protocols/oauth2)를 확인해본 결과 사용자가 request token을 주면 구글에서 authorization code를 보낸다.
+- [구글 공식 문서](https://developers.google.com/identity/protocols/oauth2)를 확인해본 결과 사용자가 request token을 주면 구글에서 authorization code를 보낸다.
 - 그 후, 사용자는 authorization code를 이용해 access token을 요청하고, access token을 이용해 구글 로그인을 수행한다.
 - 실제 프로젝트에 대입해보면 아래와 같은 흐름도가 나온다.
     
