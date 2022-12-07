@@ -2,7 +2,7 @@
 
 * 해당 글은 노션 환경에서 작성한 것으로 노션 링크를 통해 보시면 더욱 편리합니다.
 
-노션 링크 : [URL Parameter routing 트러블 슈팅](https://temporal-fender-15a.notion.site/URL-Parameter-routing-0554eea4b983491d904efd55ecd12462)
+노션 링크 : [URL Parameter routing 트러블 슈팅](https://temporal-fender-15a.notion.site/URL-Parameter-Routing-0554eea4b983491d904efd55ecd12462)
 
 ```jsx
 작성자 : 최시운
