@@ -168,6 +168,12 @@ const exerciseStore = create<ExerciseState>((set) => ({
 
 그래서! Immer.js를 도입하게 되었다.
 
+Immer.js를 사용하는 방법은 간단하다. 
+
+설치한 `immer` 모듈로부터 `produce`를 `import`하고, 불변성을 보장하기 위한 객체를 어떻게 조작할지 작성한 콜백 함수를 전달해주면 된다.
+
+<br />
+
 Immer.js를 적용해서 아까 위에 Zusthand 코드를 변경해보자!
 
 ```ts
