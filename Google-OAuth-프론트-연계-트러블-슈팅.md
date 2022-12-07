@@ -20,7 +20,7 @@ googleOAuth() {
 
 - 그 후, 로그인을 완료할 경우 아래의 구글 측에서 `/api/oauth/google/callback` 으로 **access token**과 함께 callback합니다.
     
-<img src="https://user-images.githubusercontent.com/70889358/206100113-97db885c-1165-4ee0-9e4d-dc33257ef4df.png" width="30%" />
+    <img src="https://user-images.githubusercontent.com/70889358/206100113-97db885c-1165-4ee0-9e4d-dc33257ef4df.png" width="30%" />
 
 ```tsx
 @Post("callback")
@@ -62,8 +62,8 @@ async googleOAuthCallback(@Body() body: AccessTokenDto, @Res() res: Response) {
 - [[구글 공식 문서](https://developers.google.com/identity/protocols/oauth2)](https://developers.google.com/identity/protocols/oauth2)를 확인해본 결과 사용자가 request token을 주면 구글에서 authorization code를 보낸다.
 - 그 후, 사용자는 authorization code를 이용해 access token을 요청하고, access token을 이용해 구글 로그인을 수행한다.
 - 실제 프로젝트에 대입해보면 아래와 같은 흐름도가 나온다.
-
-<img src="https://user-images.githubusercontent.com/70889358/206100226-a28d2c4c-6825-4c07-add8-032ab0e2dc73.png" width="40%"/>
+    
+    <img src="https://user-images.githubusercontent.com/70889358/206100226-a28d2c4c-6825-4c07-add8-032ab0e2dc73.png" width="40%" />
 
 1. Front-End에서 OAuth 로그인을 요청한다.
 2. Google Server에서 **access token**을 발행한다.
