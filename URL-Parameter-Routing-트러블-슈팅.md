@@ -330,3 +330,18 @@ output: {
 ---
 
 ## 참고자료
+[[Refused to execute script from because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled](https://stackoverflow.com/questions/49760641/refused-to-execute-script-from-because-its-mime-type-text-html-is-not-execut)]
+
+[[MIME type ('text/html') is not executable, and strict MIME type checking is enabled](https://stackoverflow.com/questions/49617440/mime-type-text-html-is-not-executable-and-strict-mime-type-checking-is-enab?noredirect=1&lq=1)]
+
+[[MIME-Type,Content-Type이란?](https://juyoung-1008.tistory.com/4)]
+
+[[DevServer | webpack](https://webpack.js.org/configuration/dev-server/)]
+
+[[Public Path | webpack](https://webpack.js.org/guides/public-path/)]
+
+[[Route v6.4.4](https://reactrouter.com/en/main/route/route)]
+
+[[React Router v6 튜토리얼](https://velog.io/@velopert/react-router-v6-tutorial)]
+
+[[HTML 페이지에 자바스크립트 코드와 링크를 넣는 위치 선정과 실행 순서의 이해](https://blogpack.tistory.com/1087)]
