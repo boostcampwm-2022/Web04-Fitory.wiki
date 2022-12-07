@@ -1,3 +1,5 @@
+> 작성자 : 왕승재
+
 # SSL Server Test A등급으로 올리기
 
 <img src="https://user-images.githubusercontent.com/70889358/206101213-861e3b27-7e23-4c48-9425-9d6892c8c088.png" width="50%" />
