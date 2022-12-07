@@ -1,4 +1,4 @@
-# URL Parameter routing 트러블 슈팅
+# URL Parameter Routing 트러블 슈팅
 
 * 해당 글은 노션 환경에서 작성한 것으로 노션 링크를 통해 보시면 더욱 편리합니다.
 
