@@ -23,6 +23,7 @@
 ### 👾 Trouble Shootings
 - [Date 객체가 내 PC 날짜를 참조하는거였어..?](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Date-%EA%B0%9D%EC%B2%B4%EA%B0%80-%EB%82%B4-PC-%EB%82%A0%EC%A7%9C%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EB%8A%94%EA%B1%B0%EC%98%80%EC%96%B4..%3F)
 - [FrontEnd 성능 개선기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/FrontEnd-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
+- [Google OAuth 프론트 연계](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Google-OAuth-%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%97%B0%EA%B3%84-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
