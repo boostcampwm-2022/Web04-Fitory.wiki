@@ -2,7 +2,7 @@
 
 # 기존 방식의 문제점
 
-<img src="https://user-images.githubusercontent.com/70889358/206100080-41f74bc9-23a8-4054-a096-d54baca5d437.png" width="40%" />
+<img src="https://user-images.githubusercontent.com/70889358/206100080-41f74bc9-23a8-4054-a096-d54baca5d437.png" width="50%" />
 
 - 클라이언트측에서 `/api/oauth/google`을 호출 할 경우 **AuthGuard**로 인해 자동으로 구글 로그인 페이지로 redirect됩니다.
 
@@ -63,7 +63,7 @@ async googleOAuthCallback(@Body() body: AccessTokenDto, @Res() res: Response) {
 - 그 후, 사용자는 authorization code를 이용해 access token을 요청하고, access token을 이용해 구글 로그인을 수행한다.
 - 실제 프로젝트에 대입해보면 아래와 같은 흐름도가 나온다.
     
-    <img src="https://user-images.githubusercontent.com/70889358/206100226-a28d2c4c-6825-4c07-add8-032ab0e2dc73.png" width="40%" />
+    <img src="https://user-images.githubusercontent.com/70889358/206100226-a28d2c4c-6825-4c07-add8-032ab0e2dc73.png" width="50%" />
 
 1. Front-End에서 OAuth 로그인을 요청한다.
 2. Google Server에서 **access token**을 발행한다.
