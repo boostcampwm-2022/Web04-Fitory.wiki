@@ -25,6 +25,7 @@
 - [FrontEnd 성능 개선기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/FrontEnd-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 - [Google OAuth 프론트 연계](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Google-OAuth-%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%97%B0%EA%B3%84-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 - [HTTPS 보안 등급 A+ 받기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/HTTPS-ssllab.com-%EB%93%B1%EA%B8%89-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+- [URL Parameter routing 트러블 슈팅](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/URL-Parameter-routing-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
