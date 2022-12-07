@@ -119,7 +119,7 @@ const exerciseStore = create<ExerciseState>((set) => ({
 
 끔찍하다.. 사실 이 것보다 더 코드가 복잡했다.
 
-위 코드는 불변성을 보장하도록 배열을 업데이트 `updateOneElementFromArray` 유틸 함수를 새로이 생성하고 적용한 결과이다.
+위 코드는 불변성을 보장하도록 배열을 업데이트하는 `updateOneElementFromArray` 유틸 함수를 새로이 생성하고 적용한 결과이다.
 
 <br />
 
