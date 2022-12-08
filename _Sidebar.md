@@ -114,6 +114,7 @@
 - [Week5_Day01 (221205)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week5_Day01-(221205)) 
 - [Week5_Day02 (221206)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week5_Day02-(221206))
 - [Week5_Day03 (221207)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week5_Day03-(221207))
+- [Week5_Day04 (221208)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week5_Day04-(221208))
 
 </div>
 </details>
