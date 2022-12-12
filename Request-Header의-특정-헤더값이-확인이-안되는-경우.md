@@ -1,3 +1,5 @@
+> 작성자 : 왕승재
+
 ### 상황 설명
 - 현재 우리 프로젝트는 클라이언트측에서 가지고 있는 `user_id`와 쿠키의 payload에 있는 `user_id`를 비교하여 같을 경우에만 API 호출이 가능하도록 하는 검증 단계(AuthGuard)가 있다.
 - 하지만 로컬에서는 문제 없이 request header와 쿠키에서 `user_id`를 갖고 오지만, 배포 환경에서는 request header에서 `user_id`를 갖고오지 못해 계속 unauthorized 401 에러가 발생 했다.
