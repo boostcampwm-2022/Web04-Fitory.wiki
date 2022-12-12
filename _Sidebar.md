@@ -125,6 +125,8 @@
 <summary>Week 6</summary>
 <div markdown="week1">
 
+- [Week6_Day01 (221212)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week6_Day01-(221212))
+
 </div>
 </details>
 
