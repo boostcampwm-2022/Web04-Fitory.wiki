@@ -40,8 +40,7 @@
     - 업그레이드 후에 정상적으로 TLSv1.3을 지원하는 것을 확인 할 수 있다.
         
         <img src="https://user-images.githubusercontent.com/70889358/206101462-9a51905b-43bf-4bd4-9482-eed238105398.png" width="50%" />
-    
-- 그 후, Nginx를 재시작하여 정상적으로 TLSv1.3이 적용되며 A등급이 나오는 것을 확인 할 수 있었다.
+
 
 # HSTS 설정
 
