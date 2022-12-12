@@ -27,6 +27,7 @@
 - [HTTPS 보안 등급 A+ 받기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/HTTPS-ssllab.com-%EB%93%B1%EA%B8%89-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 - [URL Parameter routing 트러블 슈팅](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/URL-Parameter-routing-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 - [Immer.js 도입기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Immer.js-%EB%8F%84%EC%9E%85%EA%B8%B0)
+- [배포 환경에서 Request Header의 특정 헤더값이 안가는 경우](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Request-Header%EC%9D%98-%ED%8A%B9%EC%A0%95-%ED%97%A4%EB%8D%94%EA%B0%92%EC%9D%B4-%ED%99%95%EC%9D%B8%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
