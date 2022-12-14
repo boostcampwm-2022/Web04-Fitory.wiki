@@ -27,7 +27,7 @@ Fitory는 여타 SNS 서비스들처럼 알림 기능을 제공한다.
 
 SSE는 Connect를 계속 유지한 채로 특정 조건에 따라 클라이언트에게 단방향으로 요청을 보낼 수 있는 방식이다.
 
-# Try 1
+# Try 1 - Interval to DB
 
 ### How
 
@@ -51,7 +51,7 @@ N명의 사용자가 있으면 M초 동안 N * M번의 요청이 DB에 전해지
 
 DB 접근이 부담스럽다면 DB 대신 서버에 전역 객체를 두면 어떨까?
 
-# Try 2
+# Try 2 - Interval to Global Object
 
 ### How
 
@@ -81,9 +81,9 @@ setInterval 방식으로 1초마다 조회하는 polling 방식은 프로세스�
 
 ### Better Idea
 
-알림 이벤트가 어디선가 일어날때만 emit하는 방식을 위해 EventEmitter를 사용해보자.
+알림 이벤트가 어디선가 일어날때만 emit하는 방식을 위해 EventEmitter를 사용해보면 어떨까?
 
-# Try 3
+# Try 3 - Event Emitter
 
 ### How
 
