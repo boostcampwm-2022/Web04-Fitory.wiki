@@ -20,6 +20,7 @@
 ### 🎙️ Meeting
 - [22.11.09 기술스택 결정 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98)
 - [22.11.09 멘토링 피드백 기반 대책 회의](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09.-%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B8%B0%EB%B0%98-%EB%8C%80%EC%B1%85-%ED%9A%8C%EC%9D%98) 
+
 ### 👾 Trouble Shootings
 - [Date 객체가 내 PC 날짜를 참조하는거였어..?](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Date-%EA%B0%9D%EC%B2%B4%EA%B0%80-%EB%82%B4-PC-%EB%82%A0%EC%A7%9C%EB%A5%BC-%EC%B0%B8%EC%A1%B0%ED%95%98%EB%8A%94%EA%B1%B0%EC%98%80%EC%96%B4..%3F)
 - [FrontEnd 성능 개선기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/FrontEnd-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
@@ -29,6 +30,7 @@
 - [Immer.js 도입기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Immer.js-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [Request Header의 특정 헤더값이 확인이 안되는 경우](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Request-Header%EC%9D%98-%ED%8A%B9%EC%A0%95-%ED%97%A4%EB%8D%94%EA%B0%92%EC%9D%B4-%ED%99%95%EC%9D%B8%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
 - [FrontEnd 성능 개선기 두번째 (네트워크 Waterfall 발생)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/FrontEnd-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-%EB%91%90%EB%B2%88%EC%A7%B8-(%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-Waterfall-%EB%B0%9C%EC%83%9D))
+- [실시간 알림을 위한 SSE 도입기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%95%8C%EB%A6%BC%EC%9D%84-%EC%9C%84%ED%95%9C-SSE-%EB%8F%84%EC%9E%85%EA%B8%B0)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
