@@ -87,10 +87,21 @@ setInterval 방식으로 1초마다 조회하는 polling 방식은 프로세스�
 
 ### How
 
+클라이언트는 최초 1회 앱 접속시 SSE Connect를 위해 1회 요청을 한다.
 
+이때 사용자 pk를 같이 전송해 EventEmitter에 `사용자pk.ch` 이름으로 이벤트를 등록한다.
+
+EventEmitter는 복수개의 Service에서 접근되므로 Singleton으로 구현되어야 한다.
+
+누군가 운동을 완료하면, 그 팔로워들의 pk를 가져와서
+
+`팔로워pk.ch` 이름의 이벤트를 emit하면 SSE Connect시 연결된 pipe를 통해
+
+각 팔로워들이 실시간으로 알림을 받을 수 있게 된다.
 
 ### Effect
 
-### Problem
+DB, 서버 전역 객체의 접근 없이 동작이 가능하다.
 
-### Better Idea
+polling 방식이 아니라서 프로세스의 부담이 없음에도 불구하고 실시간성이 보장된다.
+
