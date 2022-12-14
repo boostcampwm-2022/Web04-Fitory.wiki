@@ -127,6 +127,8 @@
 <div markdown="week1">
 
 - [Week6_Day01 (221212)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week6_Day01-(221212))
+- [Week6_Day01 (221214)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Week6_Day03(221214))
+
 
 </div>
 </details>
