@@ -5,7 +5,6 @@
 ![image](https://user-images.githubusercontent.com/33220404/207753407-d5545dec-cc10-44dd-8ae7-79bb9819054e.png)
 
 <br />
-<br />
 
 ## 🧑‍💻 팀원 소개
 
