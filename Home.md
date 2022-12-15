@@ -2,9 +2,12 @@
 
 > 귀찮은 운동을 꾸준하게! 지루한 운동을 더 재밌게!
 
-<img width="800px" alt="image" src="https://user-images.githubusercontent.com/33220404/207527418-eb43212b-5048-4357-9371-d59dc1cfd7ec.png">
+<img src="https://user-images.githubusercontent.com/33220404/207753240-29f53114-a288-443a-b263-b1b25ed70abe.png" width=200 />
 
-# 🧑‍💻 팀원 소개
+<br />
+<br />
+
+## 🧑‍💻 팀원 소개
 
 |[J029 김동규](https://github.com/KingDonggyu)|[J118 왕승재](https://github.com/essential2189)|[J160 이진재](https://github.com/edac99)|[J204 최시운](https://github.com/xilucks)|
 | :-----------: | :-------------:|:---------------:|:----------------------: |
@@ -18,9 +21,9 @@
  - 🤬 : 이게 외않되????????
  - 🤯 : 여유가 없어요... 도와주세요ㅜㅜ
 
---------------------
+<br />
 
-# 🗓 데일리 캘린더
+## 🗓 데일리 캘린더
 
 |     Week     |    월       |      화     |      수      |      목     |      금      |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
