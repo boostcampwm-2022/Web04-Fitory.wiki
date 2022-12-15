@@ -4,8 +4,6 @@
 
 ![image](https://user-images.githubusercontent.com/33220404/207753407-d5545dec-cc10-44dd-8ae7-79bb9819054e.png)
 
-<br />
-
 ## 🧑‍💻 팀원 소개
 
 |[J029 김동규](https://github.com/KingDonggyu)|[J118 왕승재](https://github.com/essential2189)|[J160 이진재](https://github.com/edac99)|[J204 최시운](https://github.com/xilucks)|
@@ -20,7 +18,7 @@
  - 🤬 : 이게 외않되????????
  - 🤯 : 여유가 없어요... 도와주세요ㅜㅜ
 
-<br />
+---
 
 ## 🗓 데일리 캘린더
 
