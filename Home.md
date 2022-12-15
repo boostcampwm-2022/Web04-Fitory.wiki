@@ -4,7 +4,7 @@
 
 <img width="800px" alt="image" src="https://user-images.githubusercontent.com/33220404/207527418-eb43212b-5048-4357-9371-d59dc1cfd7ec.png">
 
-## 🧑‍💻 팀원 소개
+# 🧑‍💻 팀원 소개
 
 |[J029 김동규](https://github.com/KingDonggyu)|[J118 왕승재](https://github.com/essential2189)|[J160 이진재](https://github.com/edac99)|[J204 최시운](https://github.com/xilucks)|
 | :-----------: | :-------------:|:---------------:|:----------------------: |
@@ -20,7 +20,7 @@
 
 --------------------
 
-## 🗓 데일리 캘린더
+# 🗓 데일리 캘린더
 
 |     Week     |    월       |      화     |      수      |      목     |      금      |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
