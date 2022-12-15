@@ -2,7 +2,7 @@
 
 > 귀찮은 운동을 꾸준하게! 지루한 운동을 더 재밌게!
 
-<img src="https://user-images.githubusercontent.com/33220404/207753240-29f53114-a288-443a-b263-b1b25ed70abe.png" width=200 />
+![image](https://user-images.githubusercontent.com/33220404/207753407-d5545dec-cc10-44dd-8ae7-79bb9819054e.png)
 
 <br />
 <br />
