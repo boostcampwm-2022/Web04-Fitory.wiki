@@ -2,6 +2,10 @@
 
 > 귀찮은 운동을 꾸준하게! 지루한 운동을 더 재밌게!
 
+<div align="center">
+    <img width="100%" alt="image" src="https://user-images.githubusercontent.com/33220404/207527418-eb43212b-5048-4357-9371-d59dc1cfd7ec.png">
+</div>
+
 ### 🧑‍💻 팀원 소개
 
 |[J029 김동규](https://github.com/KingDonggyu)|[J118 왕승재](https://github.com/essential2189)|[J160 이진재](https://github.com/edac99)|[J204 최시운](https://github.com/xilucks)|
