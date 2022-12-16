@@ -130,9 +130,11 @@ const SearchPage = lazy(() => import("@pages/SearchPage"));
 
 `enum`을 사용하면 번들 사이즈가 증가한다.
 
-트리 쉐이킹이 되지 않기 때문이다!!
+트리 쉐이킹이 되지 않기 때문이다!! (하지만! 우리가 사용하는 Webpack 번들러에서는 지원이 된다.)
 
-그래서 `const`와 `union type`으로 전부 변경했다.
+그럼에도 `enum`을 `const`와 `union type`으로 전부 변경함으로써 번들 사이즈를 줄일 수 있었다.
+
+그 이유는 `const` + `union type`의 빌드 코드보다 `enum` 빌드 코드가 확연히 많기 때문이다.
 
 ```ts
 // constants/enum.ts
