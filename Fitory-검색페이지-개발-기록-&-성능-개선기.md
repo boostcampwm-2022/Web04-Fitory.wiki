@@ -93,13 +93,13 @@ const SearchUtils = {
     return searchResult;
   },
 
-	searchUser: (
-    searchValue: string,
-    userList: SearchedUserInfo[],
-    setSearchedUser: React.Dispatch<React.SetStateAction<SearchedUserInfo[]>>,
-	  ) => {
+    searchUser: (
+       searchValue: string,
+       userList: SearchedUserInfo[],
+       setSearchedUser: React.Dispatch<React.SetStateAction<SearchedUserInfo[]>>,
+	      ) => {
     const timer = setTimeout(() => {
-      setSearchedUser(SearchUtils.searchEvent(searchValue, userList, setSearchedUser));
+       setSearchedUser(SearchUtils.searchEvent(searchValue, userList, setSearchedUser));
     }, 500);
     return () => clearTimeout(timer);
   },
