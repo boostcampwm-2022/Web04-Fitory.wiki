@@ -77,12 +77,12 @@ useEffect(() => {
 
 //유저를 검색.
 const SearchUtils = {
-	// 검색 키워드를 기반으로 유저를 필터링
-	searchEvent: (
-    word: string,
-    userList: SearchedUserInfo[],
-    setSearchedUser: (searchResult: SearchedUserInfo[]) => void,
-  ) => {
+    // 검색 키워드를 기반으로 유저를 필터링
+    searchEvent: (
+       word: string,
+       userList: SearchedUserInfo[],
+       setSearchedUser: (searchResult: SearchedUserInfo[]) => void,
+    ) => {
     if (word.length === 0) {
       return [];
     }
