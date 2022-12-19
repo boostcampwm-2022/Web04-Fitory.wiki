@@ -178,10 +178,10 @@ const SearchUtils = {
 * 검색하는 키워드가 없으면 API 요청을 날리지 않음
 ``` typescript
 const timer = setTimeout(async () => {
-			//값이 없을 경우 api 요청을 하지 않음.
-			if (!searchValue) return setSearchedUser([]);
+      //값이 없을 경우 api 요청을 하지 않음.
+      if (!searchValue) return setSearchedUser([]);
       const userList = await UserAPI.searchUserByKeyword(searchValue);
-			// 반환할 결과가 없을 때, 빈 배열로 반환
+      // 반환할 결과가 없을 때, 빈 배열로 반환
       if (!userList) return setSearchedUser([]);
       return setSearchedUser(userList);
     }, 500);
