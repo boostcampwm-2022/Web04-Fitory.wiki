@@ -32,7 +32,8 @@
 - [FrontEnd 성능 개선기 두번째 (네트워크 Waterfall 발생)](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/FrontEnd-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-%EB%91%90%EB%B2%88%EC%A7%B8-(%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-Waterfall-%EB%B0%9C%EC%83%9D))
 - [실시간 알림을 위한 SSE 도입기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%95%8C%EB%A6%BC%EC%9D%84-%EC%9C%84%ED%95%9C-SSE-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [Fitory 검색페이지 개발 & 성능 개선기](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/Fitory-%EA%B2%80%EC%83%89%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-&-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
-- [DB 성능 개선](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/DB-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
+- [Index를 이용한 DB 성능 개선 일지](https://www.essential2189.dev/db-performance-index)
+- [Full Text Search를 이용한 DB 성능 개선 일지](https://www.essential2189.dev/db-performance-fts)
 
 ### 🛠 Tech Semina
 - [22.11.09. 테크 세미나](https://github.com/boostcampwm-2022/Web04-Fitory/wiki/22.11.09-%ED%85%8C%ED%81%AC%EC%84%B8%EB%AF%B8%EB%82%98)
